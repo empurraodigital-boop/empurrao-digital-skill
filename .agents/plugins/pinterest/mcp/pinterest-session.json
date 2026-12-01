@@ -3,10 +3,10 @@
   "app_name": "Empurrão Digital",
   "api_version": "v5",
   "default_env": "production",
-  "redirect_uri": "http://127.0.0.1:8790/callback",
-  "username": "",
-  "account_type": "",
-  "website_url": "",
+  "redirect_uri": "http://localhost:8790/callback",
+  "username": "empurraodigital",
+  "account_type": "BUSINESS",
+  "website_url": "http://www.empurraodigital.com.br",
   "production_scopes": [
     "boards:read",
     "pins:read",
@@ -20,11 +20,11 @@
     "user_accounts:read"
   ],
   "production_expires_at": "2026-12-02T07:00:49.000Z",
-  "sandbox_expires_at": "2026-12-31T06:55:45.000Z",
+  "sandbox_expires_at": "2026-12-31T12:34:56.731Z",
   "refresh_expires_at": null,
-  "authorized_at": "2026-12-01T07:03:59.839Z",
-  "enc": "PUOCVQcJ+QxQzXFXMKWmP6vnpHdUSgkutMWb31hXxkZhyR2NLddehWLMN0Gkj0+xkxPDx0arKLJYljrGmhaFAacwdmU+5a9aikyqLmctijq2cG8Ozl4aAvyj4yojnzyeQJ+A0ArYEmJZgTPr02L3YZi3rpISVcnyAwF53IiYTwtW3zo183PVG2/j54d+1YWcVznq2dmdsaVFDSxn761KG9mP5SLYNArJtBFPhbvJE0Qg0h+lUgWSWD7wSgTH7bpMWPAGYytVXJKVcER8H575TNjFy+yHPFMI7z+e25ow3+sqNcICX6r4Mf1Sf0/yeLTeRSBHgSALANtU1ZFCojZVCE67+JqNB2t6Abnjssh9DEFO9O+h4g3A083CxkZeA7MPss6+6bVKLB/CBRf0tA3FcS1jBCjnta/ATNfi85gANQqXPhjANdy0Etr0/bpW/L9oiFrdnfZeMgGF9Qqvxnnpr0otYBAFbvBLAKYl0pe3vEjJCaOr4YPtaNVbF/lGWE4pz9jgpvo1U7ApryaHTmWhXpWlVdBG3ILIn6FM3XQR648xn0nkFXNtWSS6m4M=",
-  "iv": "1gvpKMjaScXU727J",
-  "tag": "zMrdScoiCHr8w+7NIzH00g==",
-  "key_b64": "qPVQriw78JPhPGKnuoRhrV0o2+lZdkj4coj9RUnT/7k="
+  "authorized_at": "2026-12-01T12:34:57.186Z",
+  "enc": "TKZbv7nlouIrOewvztw4gCVIZa8LTfYaF4YiYhtLOc7Z3uJkPpLtmkJj4VXajmQQnaTW9oZGdxWo8P9UBq5dZo+2WDk3qOfy7TWLLm9uwYFd3N3/xYDVxXgrWpwNn5/qZVETaV4V2PEkuhW4AOfc9YlHpo3Mhkd6nvvcmuhHhUUty+fxZ1rACx8fF07FaqiUXnGUXx6HuDDw4kjU5uk+3IQ/UKt2PzI4yvMGzsuBrRWd5auHu/P4v3Vt5uQhejdM2NUV05BJStoKWABgAYIEmgwLFN6/kVL25jtTCgluGOCX1B1Z6TRO5YVNg+gkYlpzwQjRA33qyojn03yiROPoMmFKbFF0vVcCWYYe2FyWxdyBO09gsF7p/ShdMVAQtQpd7umDc8y/C9xbHW1Ssz8lXj82SIsIog/RPNe4Gq3sCzr5+qqruC/D3squazDqN2S8RkaNDqWHO/y3EEegqaQp4WzNik2FIMZZDI6T/cZ1azG+K14Q5XMo1iMyCDk3RGP1O2oYROeUC4Prc9PgYb8tdRsjSG6Xru0VhTV3cjuJmdW0YvOqElsfgqpc2THcby0XgT4s3EW4ZCVEfbbdu82cmeUyEiBewlDvBEJA1eNhmSMPiQeO",
+  "iv": "6CLFdcpSlKNU1+au",
+  "tag": "46OHhy/pdFq/qE4+MgELuA==",
+  "key_b64": "1RuE5MPFJrAjgaMnINxVQnC6ifxcBVJHD4hUM1MHimw="
 }
