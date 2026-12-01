@@ -1,0 +1,30 @@
+{
+  "app_id": "1647393",
+  "app_name": "Empurrão Digital",
+  "api_version": "v5",
+  "default_env": "production",
+  "redirect_uri": "http://127.0.0.1:8790/callback",
+  "username": "",
+  "account_type": "",
+  "website_url": "",
+  "production_scopes": [
+    "boards:read",
+    "pins:read",
+    "user_accounts:read"
+  ],
+  "sandbox_scopes": [
+    "boards:read",
+    "boards:write",
+    "pins:read",
+    "pins:write",
+    "user_accounts:read"
+  ],
+  "production_expires_at": "2026-12-02T07:00:49.000Z",
+  "sandbox_expires_at": "2026-12-31T06:55:45.000Z",
+  "refresh_expires_at": null,
+  "authorized_at": "2026-12-01T07:03:59.839Z",
+  "enc": "PUOCVQcJ+QxQzXFXMKWmP6vnpHdUSgkutMWb31hXxkZhyR2NLddehWLMN0Gkj0+xkxPDx0arKLJYljrGmhaFAacwdmU+5a9aikyqLmctijq2cG8Ozl4aAvyj4yojnzyeQJ+A0ArYEmJZgTPr02L3YZi3rpISVcnyAwF53IiYTwtW3zo183PVG2/j54d+1YWcVznq2dmdsaVFDSxn761KG9mP5SLYNArJtBFPhbvJE0Qg0h+lUgWSWD7wSgTH7bpMWPAGYytVXJKVcER8H575TNjFy+yHPFMI7z+e25ow3+sqNcICX6r4Mf1Sf0/yeLTeRSBHgSALANtU1ZFCojZVCE67+JqNB2t6Abnjssh9DEFO9O+h4g3A083CxkZeA7MPss6+6bVKLB/CBRf0tA3FcS1jBCjnta/ATNfi85gANQqXPhjANdy0Etr0/bpW/L9oiFrdnfZeMgGF9Qqvxnnpr0otYBAFbvBLAKYl0pe3vEjJCaOr4YPtaNVbF/lGWE4pz9jgpvo1U7ApryaHTmWhXpWlVdBG3ILIn6FM3XQR648xn0nkFXNtWSS6m4M=",
+  "iv": "1gvpKMjaScXU727J",
+  "tag": "zMrdScoiCHr8w+7NIzH00g==",
+  "key_b64": "qPVQriw78JPhPGKnuoRhrV0o2+lZdkj4coj9RUnT/7k="
+}
